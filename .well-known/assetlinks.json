@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.skybotak01_crypto.twa",
+        "sha256_cert_fingerprints": ["07:AC:57:67:8A:26:12:8E:B2:03:13:34:51:48:AE:F4:1F:E0:53:5A:7A:D9:E5:F1:9C:C0:40:9F:51:0E:DC:E7"]
+      }
+    }]
